@@ -1,0 +1,224 @@
+student_id,age,gender,year_of_study,major_category,residence_type,chronotype,avg_bedtime_hour,avg_sleep_hours_weekday,weekend_sleep_delta_hours,pre_sleep_screen_time_min,daily_screen_time_hours,primary_device,device_free_before_bed,caffeine_drinks_per_day,naps_per_week,sleep_quality_score,exercise_days_per_week,energy_level,concentration_difficulty,weekly_study_hours,class_attendance_percent,has_part_time_job,semester_type,cgpa
+STU2003,20,Male,4,Social Sciences,With Family,Intermediate,23.4,8.4,1.8,22,2.3,Smartphone,No,2,1,9.0,2,5.0,1.0,19.0,69.7,Yes,Spring,3.15
+STU2005,23,Female,4,Social Sciences,Off-campus Apartment,Early Bird,23.4,5.9,2.0,27,4.5,Smartphone,No,4,2,7.0,6,8.0,3.0,23.6,79.9,No,Summer,2.74
+STU2007,19,Female,2,Social Sciences,With Family,Intermediate,22.4,5.7,3.7,25,4.0,Smartphone,No,3,1,6.0,1,5.0,8.0,9.9,60.4,Yes,Summer,2.6
+STU2008,21,Female,3,Humanities,Off-campus Apartment,Night Owl,1.5,4.0,3.8,28,9.1,Smartphone,No,1,3,6.0,2,5.0,10.0,14.5,69.5,No,Spring,2.62
+STU2010,17,Male,4,STEM,Dormitory,Intermediate,23.5,5.6,1.0,28,5.5,Laptop,No,2,2,10.0,6,8.0,4.0,15.6,80.1,Yes,Fall,2.85
+STU2011,21,Female,2,STEM,Dormitory,Early Bird,22.1,8.1,1.2,34,6.4,Smartphone,No,3,0,10.0,1,4.0,7.0,17.9,74.1,No,Fall,3.13
+STU2015,21,Male,2,Business,Dormitory,Early Bird,21.6,7.5,0.6,40,4.2,Smartphone,No,2,3,10.0,7,6.0,7.0,26.8,76.4,Yes,Summer,2.75
+STU2018,18,Female,1,Arts,With Family,Early Bird,21.6,6.9,1.2,27,6.3,Smartphone,No,0,1,7.0,0,7.0,5.0,12.9,94.8,No,Fall,2.92
+STU2019,25,Prefer not to say,1,STEM,Dormitory,Night Owl,1.6,4.5,0.3,23,3.4,Laptop,No,0,2,5.0,2,6.0,5.0,15.2,75.9,No,Spring,2.88
+STU2021,19,Male,1,Business,Homestay,Intermediate,0.2,5.1,2.1,33,5.6,Laptop,Yes,1,1,7.0,7,5.0,9.0,10.1,90.9,No,Fall,2.57
+STU2023,22,Male,5,Business,With Family,Intermediate,22.9,5.7,1.0,16,5.4,Smartphone,No,2,1,7.0,4,5.0,6.0,19.8,58.7,No,Summer,2.51
+STU2025,23,Female,3,Humanities,With Family,Intermediate,0.3,5.7,0.5,42,6.7,Smartphone,No,3,1,5.0,3,4.0,5.0,12.5,81.2,No,Fall,3.01
+STU2027,21,Female,3,Health Sciences,Dormitory,Night Owl,0.4,5.2,0.4,56,2.7,Tablet,No,4,1,6.0,1,5.0,5.0,21.3,78.3,No,Spring,3.04
+STU2028,23,Female,3,Humanities,With Family,Intermediate,1.3,6.3,1.9,30,5.2,Smartphone,Yes,0,1,7.0,5,6.0,7.0,11.5,68.4,Yes,Spring,2.65
+STU2029,20,Male,1,Social Sciences,Dormitory,Night Owl,1.3,6.5,1.5,35,5.3,Smartphone,No,1,3,9.0,4,6.0,6.0,10.0,97.0,No,Fall,2.58
+STU2030,21,Female,1,STEM,Dormitory,Intermediate,0.6,5.0,2.9,0,7.8,Smartphone,No,2,2,7.0,1,3.0,10.0,13.9,70.5,No,Fall,3.15
+STU2032,20,Male,3,Arts,Off-campus Apartment,Intermediate,22.3,7.4,-0.3,45,5.6,Smartphone,No,1,1,7.0,7,9.0,7.0,19.0,86.7,No,Fall,2.88
+STU2033,20,Male,3,STEM,With Family,Night Owl,1.6,5.1,2.2,63,3.8,Smartphone,Yes,1,3,3.0,5,1.0,6.0,17.6,89.4,No,Fall,3.05
+STU2037,25,Female,5,STEM,Dormitory,Intermediate,0.3,6.1,2.7,56,8.8,Smartphone,Yes,1,1,5.0,0,5.0,7.0,15.3,100.0,No,Fall,2.73
+STU2038,20,Male,1,Business,Homestay,Early Bird,22.5,8.5,1.1,32,7.5,Laptop,Yes,2,1,6.0,7,8.0,5.0,0.0,64.6,No,Fall,2.26
+STU2040,21,Male,4,Business,Dormitory,Intermediate,22.2,7.2,0.9,33,7.5,Laptop,No,2,1,9.0,7,6.0,4.0,17.3,90.8,No,Fall,2.9
+STU2041,20,Male,1,Social Sciences,Off-campus Apartment,Intermediate,1.3,6.2,0.7,8,3.4,Smartphone,No,0,1,9.0,2,2.0,4.0,19.4,86.6,No,Fall,2.41
+STU2048,21,Male,1,Health Sciences,Off-campus Apartment,Early Bird,22.3,8.0,1.0,29,8.8,Smartphone,Yes,2,0,10.0,2,5.0,3.0,7.6,100.0,Yes,Fall,2.9
+STU2049,20,Male,5,Business,Dormitory,Early Bird,23.4,7.1,0.7,20,0.5,Smartphone,No,0,0,6.0,3,7.0,5.0,21.9,97.4,No,Fall,2.73
+STU2051,20,Male,2,Business,Off-campus Apartment,Night Owl,0.7,6.6,3.1,57,5.0,Laptop,No,2,2,6.0,7,8.0,4.0,20.2,97.6,No,Spring,3.01
+STU2054,21,Female,3,Health Sciences,Dormitory,Early Bird,21.6,8.5,1.3,25,9.4,Smartphone,No,0,2,9.0,3,5.0,9.0,17.0,80.0,No,Fall,3.17
+STU2055,22,Male,5,STEM,With Family,Intermediate,1.5,7.3,0.8,31,4.9,Smartphone,No,1,0,6.0,2,9.0,7.0,21.3,68.5,Yes,Fall,3.12
+STU2056,22,Female,4,Arts,Dormitory,Intermediate,0.0,8.4,-1.0,60,5.4,Laptop,Yes,1,1,7.0,6,9.0,3.0,12.4,77.5,No,Spring,2.95
+STU2057,24,Male,2,Health Sciences,With Family,Intermediate,23.5,6.3,2.2,28,6.2,Smartphone,No,2,4,6.0,3,5.0,5.0,21.6,78.4,No,Fall,2.99
+STU2060,25,Female,1,STEM,Dormitory,Night Owl,1.6,6.6,2.3,40,3.1,Laptop,No,0,0,7.0,7,5.0,2.0,13.4,67.5,Yes,Summer,2.833833671399594
+STU2062,19,Male,2,STEM,Dormitory,Night Owl,1.6,6.9,3.2,32,3.8,Smartphone,Yes,5,1,9.0,3,6.0,5.0,6.8,68.6,No,Fall,2.35
+STU2064,18,Female,4,Health Sciences,Homestay,Early Bird,23.1,6.9,-0.0,21,0.9,Smartphone,No,0,0,8.0,0,5.0,4.0,12.6,79.2,No,Spring,2.99
+STU2065,21,Female,2,Social Sciences,With Family,Early Bird,22.3,9.0,1.0,28,5.2,Smartphone,Yes,1,0,10.0,2,4.0,4.0,19.6,100.0,No,Fall,3.03
+STU2066,20,Female,3,STEM,With Family,Intermediate,0.1,8.0,0.4,16,5.9,Laptop,No,0,3,10.0,6,2.0,5.0,8.0,90.8,No,Fall,2.58
+STU2071,21,Female,2,STEM,With Family,Intermediate,0.9,7.5,3.3,69,4.0,Smartphone,No,0,2,6.0,6,5.0,9.0,10.0,93.3,No,Spring,2.68
+STU2072,18,Female,3,Health Sciences,With Family,Night Owl,2.8,6.7,-0.7,60,4.0,Laptop,No,1,2,8.0,3,5.0,1.0,18.0,83.2,Yes,Spring,2.88
+STU2074,18,Male,5,Humanities,Dormitory,Night Owl,1.4,5.9,3.1,52,4.1,Laptop,No,1,1,5.0,7,5.0,6.0,19.8,64.0,Yes,Spring,2.55
+STU2078,22,Female,5,STEM,Off-campus Apartment,Intermediate,1.5,6.8,0.9,17,4.0,Laptop,No,1,2,6.0,1,10.0,5.0,14.3,69.8,No,Fall,2.8
+STU2082,20,Female,4,Business,Dormitory,Intermediate,1.1,6.3,1.3,50,6.1,Smartphone,No,0,1,6.0,6,9.0,4.0,22.9,87.1,Yes,Spring,2.54
+STU2085,17,Male,5,Humanities,Dormitory,Intermediate,23.1,8.3,0.3,19,6.0,Smartphone,No,1,1,10.0,6,8.0,5.0,18.9,87.9,No,Spring,3.17
+STU2086,20,Female,2,STEM,Dormitory,Night Owl,1.4,8.6,1.2,50,4.3,Smartphone,Yes,0,1,10.0,4,10.0,4.0,16.5,82.9,No,Spring,2.92
+STU2087,18,Female,5,STEM,Off-campus Apartment,Early Bird,21.6,7.8,1.5,29,4.1,Laptop,No,2,0,10.0,2,3.0,3.0,27.1,100.0,No,Fall,3.14
+STU2089,20,Female,4,Business,Dormitory,Night Owl,1.9,7.0,1.0,52,6.8,Laptop,No,0,1,9.0,6,6.0,5.0,11.7,81.8,Yes,Fall,2.7
+STU2092,17,Prefer not to say,4,STEM,Dormitory,Night Owl,22.2,3.9,1.8,99,2.4,Smartphone,No,3,4,1.0,7,4.0,8.0,26.9,84.4,Yes,Fall,2.86
+STU2093,19,Female,1,STEM,Dormitory,Intermediate,0.1,6.3,1.6,73,8.7,Smartphone,No,0,1,8.0,0,7.0,10.0,15.4,75.8,No,Spring,2.77
+STU2094,23,Male,4,STEM,Dormitory,Early Bird,22.8,8.6,-0.5,11,6.0,Laptop,No,0,0,10.0,2,9.0,7.0,22.5,99.3,No,Spring,3.22
+STU2095,20,Female,3,Law,Dormitory,Early Bird,23.2,8.2,1.2,22,3.2,Smartphone,No,0,1,10.0,4,8.0,8.0,12.6,81.3,No,Spring,3.42
+STU2097,20,Male,3,Health Sciences,Off-campus Apartment,Intermediate,22.7,5.0,1.7,43,1.1,Laptop,No,1,2,7.0,3,1.0,2.0,16.3,82.0,No,Spring,2.72
+STU2098,19,Male,4,STEM,Dormitory,Intermediate,22.0,7.9,1.2,20,5.1,Smartphone,No,1,2,10.0,1,5.0,6.0,18.5,90.8,No,Fall,3.35
+STU2100,20,Male,2,STEM,With Family,Intermediate,21.5,7.0,1.1,52,9.6,Laptop,No,2,0,7.0,7,6.0,7.0,18.5,97.0,No,Spring,2.79
+STU2101,19,Male,3,Business,Off-campus Apartment,Intermediate,0.3,7.1,1.8,56,8.4,Smartphone,No,2,1,6.0,5,5.0,6.0,19.9,82.1,No,Spring,3.25
+STU2103,21,Female,3,Social Sciences,Off-campus Apartment,Intermediate,1.5,4.9,0.5,47,5.7,Smartphone,No,3,1,7.0,4,5.758762886597938,8.0,17.2,89.0,No,Fall,2.54
+STU2106,19,Female,4,Business,With Family,Intermediate,23.5,8.3,0.3,64,6.0,Smartphone,No,2,3,10.0,5,6.0,5.0,16.2,92.5,Yes,Spring,3.08
+STU2108,22,Female,1,STEM,Off-campus Apartment,Early Bird,23.1,5.8,2.9,27,5.2,Laptop,No,2,1,7.0,2,4.0,5.0,4.2,61.3,Yes,Spring,2.44
+STU2109,22,Male,4,Health Sciences,Off-campus Apartment,Intermediate,0.6,8.1,0.9,42,6.6,Smartphone,No,1,2,9.0,4,7.0,6.0,17.5,85.9,No,Fall,2.81
+STU2110,23,Female,2,Social Sciences,With Family,Night Owl,3.1,4.0,1.1,32,9.2,Laptop,Yes,3,3,5.0,1,6.0,9.0,3.0,82.3,Yes,Fall,2.27
+STU2111,22,Female,1,STEM,Off-campus Apartment,Night Owl,1.9,6.0,2.5,75,4.8,Laptop,Yes,3,2,6.0,4,5.0,4.0,19.4,73.8,No,Spring,3.48
+STU2113,18,Female,5,STEM,Off-campus Apartment,Night Owl,0.7,4.8,1.7,50,4.8,Smartphone,Yes,0,1,7.0,2,6.0,4.0,9.9,78.1,No,Fall,2.64
+STU2115,23,Female,5,STEM,With Family,Intermediate,23.3,5.8,2.3,12,3.9,Smartphone,No,2,1,8.0,7,2.0,5.0,15.7,63.7,No,Fall,2.19
+STU2121,19,Male,1,Social Sciences,Off-campus Apartment,Early Bird,0.4,6.1,1.3,19,1.6,Tablet,No,1,1,7.0,2,4.0,6.0,24.1,71.2,No,Spring,2.98
+STU2124,19,Male,2,Health Sciences,With Family,Intermediate,23.7,4.9,3.0,15,4.6,Laptop,No,1,0,6.0,6,5.0,8.0,9.9,63.4,Yes,Fall,2.89
+STU2129,17,Male,1,Social Sciences,Homestay,Early Bird,22.4,8.6,0.4,17,7.9,Tablet,Yes,1,0,10.0,3,7.0,4.0,19.9,79.6,Yes,Spring,3.31
+STU2131,22,Male,1,Social Sciences,Dormitory,Early Bird,23.0,7.9,-0.1,12,7.3,Smartphone,No,2,0,10.0,3,5.0,4.0,10.3,100.0,Yes,Fall,3.05
+STU2132,21,Female,1,Humanities,Dormitory,Early Bird,21.9,8.7,0.7,18,4.8,Smartphone,No,0,0,7.271255060728745,2,10.0,5.0,11.3,82.2,No,Spring,2.89
+STU2133,19,Female,3,Health Sciences,Dormitory,Night Owl,1.6,5.0,1.5,70,7.3,Laptop,No,1,1,6.0,4,5.758762886597938,5.176954732510288,21.6,100.0,No,Spring,3.09
+STU2135,20,Female,2,STEM,Off-campus Apartment,Intermediate,0.6,5.2,2.2,34,6.1,Smartphone,Yes,1,6,8.0,1,1.0,6.0,16.8,74.5,Yes,Summer,2.56
+STU2137,18,Male,3,Business,Off-campus Apartment,Night Owl,1.7,6.7,2.4,42,2.8,Laptop,No,3,1,7.0,7,4.0,4.0,19.7,74.5,No,Summer,2.89
+STU2138,21,Male,5,STEM,Off-campus Apartment,Intermediate,0.1,7.2,3.0,47,7.5,Laptop,No,5,2,9.0,4,5.0,7.0,17.6,80.1,Yes,Spring,2.833833671399594
+STU2141,20,Male,4,Business,With Family,Intermediate,1.5,6.6,2.0,46,3.8,Laptop,No,1,0,9.0,4,7.0,5.0,21.2,76.1,No,Fall,2.98
+STU2149,20,Male,5,Law,Dormitory,Night Owl,1.8,5.3,2.4,54,5.7,Laptop,No,3,0,4.0,0,5.0,6.0,21.2,79.8,Yes,Fall,2.92
+STU2151,19,Male,4,STEM,With Family,Night Owl,0.8,5.3,2.3,30,2.1,Laptop,Yes,1,1,7.0,3,7.0,4.0,22.9,86.8,Yes,Spring,2.56
+STU2152,21,Male,1,Arts,Dormitory,Night Owl,1.7,3.2,3.8,37,9.4,Smartphone,No,2,1,3.0,2,1.0,8.0,10.5,76.9,No,Spring,1.9
+STU2153,22,Female,2,STEM,Off-campus Apartment,Night Owl,22.7,4.5,2.1,62,6.8,Laptop,No,1,4,5.0,4,7.0,7.0,13.5,84.6,No,Summer,2.56
+STU2157,22,Male,2,STEM,Dormitory,Early Bird,21.7,6.6,2.7,4,10.3,Smartphone,No,1,1,8.0,1,5.0,4.0,15.3,83.5,Yes,Fall,3.06
+STU2161,18,Female,2,Business,Off-campus Apartment,Intermediate,23.4,7.3,2.4,23,6.4,Laptop,No,0,3,10.0,4,7.0,5.176954732510288,15.7,85.0,No,Summer,2.61
+STU2162,18,Male,4,Humanities,With Family,Night Owl,1.9,6.4,1.7,42,10.2,Tablet,No,2,1,7.0,7,5.0,5.0,8.8,76.6,No,Fall,2.66
+STU2166,21,Female,3,STEM,Dormitory,Early Bird,23.5,6.8,1.4,26,3.6,Smartphone,No,0,2,9.0,1,5.0,7.0,39.1,84.5,No,Summer,2.85
+STU2170,19,Male,5,STEM,With Family,Intermediate,0.5,5.7,2.9,63,7.2,Laptop,No,0,0,6.0,4,4.0,5.0,17.6,67.4,No,Fall,2.78
+STU2171,21,Female,5,STEM,Dormitory,Intermediate,21.7,5.9,0.2,56,8.2,Smartphone,No,1,3,7.0,6,8.0,6.0,12.0,81.7,Yes,Summer,2.42
+STU2174,27,Male,2,Business,Dormitory,Early Bird,23.5,8.1,-0.5,29,9.4,Smartphone,No,2,0,8.0,4,6.0,1.0,10.7,84.2,Yes,Fall,3.17
+STU2175,19,Female,3,STEM,With Family,Intermediate,23.5,5.5,0.5,40,3.7,Laptop,Yes,2,2,7.0,4,6.0,5.0,5.2,87.3,No,Spring,2.6
+STU2179,21,Female,1,Social Sciences,Dormitory,Intermediate,23.4,5.3,2.4,45,10.8,Smartphone,No,1,1,7.0,7,6.0,7.0,8.0,87.5,Yes,Spring,2.57
+STU2180,19,Male,5,Humanities,Dormitory,Night Owl,1.6,4.9,2.4,75,6.6,Smartphone,No,4,2,4.0,1,5.758762886597938,7.0,12.5,63.7,No,Spring,2.15
+STU2185,19,Male,2,STEM,Off-campus Apartment,Early Bird,23.3,8.5,1.3,18,7.9,Smartphone,No,1,1,10.0,1,5.0,4.0,8.2,100.0,Yes,Spring,3.06
+STU2187,18,Female,3,Arts,Off-campus Apartment,Night Owl,2.2,5.6,1.1,57,5.9,Tablet,Yes,1,2,6.0,0,6.0,5.0,16.3,66.0,No,Fall,2.4
+STU2189,19,Female,5,Social Sciences,Off-campus Apartment,Night Owl,1.6,4.6,2.4,55,7.4,Smartphone,No,0,2,5.0,2,6.0,6.0,21.7,80.9,Yes,Spring,2.51
+STU2196,22,Female,2,Business,Off-campus Apartment,Early Bird,22.7,6.4,0.4,24,3.2,Laptop,Yes,0,0,9.0,2,5.0,5.0,21.0,66.5,No,Fall,2.76
+STU2198,17,Female,3,Social Sciences,Dormitory,Early Bird,21.4,6.2,2.7,35,6.4,Smartphone,Yes,2,1,8.0,7,3.0,7.0,12.4,80.9,Yes,Fall,2.54
+STU2199,19,Female,1,Arts,Off-campus Apartment,Intermediate,23.7,7.7,0.4,58,5.8,Smartphone,No,1,1,5.0,7,5.758762886597938,4.0,11.2,90.9,Yes,Fall,2.57
+STU2200,19,Male,4,STEM,Off-campus Apartment,Intermediate,20.7,6.3,1.7,27,6.8,Smartphone,Yes,2,0,5.0,7,6.0,6.0,8.3,83.2,No,Fall,2.5
+STU2201,17,Male,4,Arts,Dormitory,Intermediate,0.6,6.9,1.2,22,5.0,Laptop,Yes,2,1,9.0,4,3.0,8.0,22.9,64.7,Yes,Spring,3.05
+STU2207,19,Male,3,STEM,Off-campus Apartment,Night Owl,22.4,5.0,0.5,82,6.4,Smartphone,No,5,3,3.0,6,2.0,9.0,3.7,71.5,Yes,Summer,2.39
+STU2208,19,Non-binary,3,Business,Off-campus Apartment,Intermediate,23.2,5.7,1.6,75,10.4,Laptop,No,3,0,5.0,4,6.0,8.0,15.9,62.9,No,Spring,2.61
+STU2210,22,Male,5,STEM,With Family,Intermediate,0.1,6.9,1.8,33,5.1,Laptop,No,2,1,7.0,2,6.0,6.0,20.9,71.1,Yes,Fall,2.72
+STU2211,22,Female,2,STEM,Homestay,Early Bird,21.8,7.5,2.8,39,8.7,Laptop,No,0,2,7.0,0,7.0,4.0,19.4,89.2,Yes,Spring,2.95
+STU2212,17,Male,1,Business,Dormitory,Night Owl,0.6,3.2,2.1,61,5.1,Laptop,No,2,4,2.0,3,2.0,8.0,26.3,74.0,No,Fall,3.18
+STU2218,22,Male,5,STEM,Dormitory,Early Bird,23.2,7.0,1.5,14,7.6,Laptop,Yes,1,0,7.0,2,5.0,5.0,11.6,72.8,Yes,Summer,2.85
+STU2219,20,Female,5,Business,Dormitory,Intermediate,23.7,8.2,0.9,41,4.1,Laptop,No,3,1,9.0,4,6.0,2.0,18.7,71.0,No,Summer,3.13
+STU2220,23,Male,5,STEM,With Family,Intermediate,24.0,5.6,2.4,22,7.4,Laptop,No,2,1,8.0,4,3.0,5.0,28.8,67.6,No,Spring,2.92
+STU2221,20,Male,4,Social Sciences,With Family,Early Bird,21.9,7.1,0.4,0,3.9,Smartphone,Yes,0,1,8.0,1,4.0,3.0,21.4,82.1,No,Spring,2.88
+STU2228,20,Male,4,Social Sciences,With Family,Night Owl,0.8,8.1,0.3,50,3.9,Laptop,No,1,0,9.0,0,6.0,6.0,29.8,80.2,No,Fall,3.39
+STU2231,19,Female,2,STEM,With Family,Early Bird,22.8,6.8,1.8,20,0.5,Tablet,No,2,1,8.0,6,8.0,5.0,19.1,81.4,No,Spring,2.94
+STU2233,17,Female,4,Health Sciences,Dormitory,Intermediate,23.1,5.7,2.2,72,7.3,Smartphone,No,2,2,6.0,3,2.0,7.0,17.5,73.7,Yes,Fall,3.03
+STU2239,22,Male,1,STEM,Off-campus Apartment,Night Owl,0.7,6.2,1.8,53,4.1,Tablet,No,0,5,9.0,7,9.0,6.0,15.9,80.3,Yes,Fall,2.95
+STU2245,20,Female,2,Business,Dormitory,Intermediate,1.5,8.2,0.8,25,5.2,Laptop,Yes,0,1,10.0,1,10.0,6.0,13.5,80.3,No,Spring,3.25
+STU2246,20,Female,2,STEM,Off-campus Apartment,Intermediate,23.5,7.0,0.1,54,7.4,Smartphone,No,2,5,8.0,5,2.0,8.0,11.8,72.2,No,Spring,2.64
+STU2248,21,Male,1,Health Sciences,Off-campus Apartment,Intermediate,21.6,6.4,0.3,56,6.4,Smartphone,No,2,3,7.0,7,7.0,6.0,12.1,76.8,No,Spring,2.59
+STU2252,20,Female,1,Business,With Family,Night Owl,3.9,6.4,1.8,33,3.2,Smartphone,No,3,1,7.0,4,3.0,5.0,10.2,55.4,No,Summer,2.88
+STU2253,24,Female,4,STEM,Off-campus Apartment,Intermediate,1.5,4.9,3.2,32,2.8,Smartphone,No,1,0,6.0,2,4.0,4.0,31.4,73.4,Yes,Spring,3.18
+STU2257,20,Female,2,STEM,With Family,Night Owl,1.3,3.8,3.1,54,5.1,Laptop,No,4,6,6.0,5,4.0,7.0,20.4,36.9,Yes,Spring,2.93
+STU2258,18,Female,5,Business,Dormitory,Early Bird,22.4,9.1,0.9,26,7.5,Smartphone,Yes,0,1,10.0,7,7.0,7.0,24.7,87.4,Yes,Fall,3.69
+STU2263,22,Female,2,STEM,Dormitory,Intermediate,23.2,8.2,2.1,49,3.9,Laptop,No,0,2,10.0,1,4.0,1.0,16.9,92.4,Yes,Spring,3.26
+STU2264,19,Female,1,STEM,With Family,Intermediate,23.0,6.8,3.0,45,7.4,Smartphone,No,3,2,8.0,0,7.0,3.0,18.0,82.0,No,Fall,2.9
+STU2265,22,Female,3,Business,With Family,Night Owl,1.9,5.7,2.8,57,4.8,Smartphone,No,3,3,5.0,7,4.0,3.0,19.6,71.4,No,Spring,2.73
+STU2266,20,Female,4,Law,Off-campus Apartment,Intermediate,22.6,6.1,0.9,38,6.0,Smartphone,Yes,0,0,8.0,4,7.0,8.0,12.5,65.7,No,Fall,2.66
+STU2267,23,Male,4,Social Sciences,Off-campus Apartment,Night Owl,1.0,5.1,1.9,76,4.3,Smartphone,Yes,5,0,7.0,0,2.0,3.0,29.3,79.3,Yes,Summer,2.84
+STU2268,17,Female,4,Business,Dormitory,Early Bird,21.5,8.2,0.1,16,5.0,Smartphone,No,0,1,9.0,1,5.0,4.0,10.3,100.0,No,Summer,2.86
+STU2270,22,Male,4,Social Sciences,With Family,Intermediate,1.3,5.9,2.2,65,6.7,Smartphone,No,1,3,5.0,6,5.0,4.0,16.6,83.5,Yes,Spring,3.17
+STU2271,22,Female,4,Social Sciences,With Family,Intermediate,23.6,8.7,1.3,13,9.7,Laptop,No,2,3,10.0,3,6.0,3.0,8.0,100.0,No,Fall,2.57
+STU2273,19,Prefer not to say,4,Health Sciences,Dormitory,Early Bird,22.7,7.0,0.5,20,10.3,Smartphone,No,2,3,8.0,0,6.0,7.0,7.7,85.1,No,Fall,2.69
+STU2275,20,Female,4,STEM,Dormitory,Early Bird,22.5,8.8,0.7,20,3.2,Tablet,No,0,1,10.0,0,6.0,3.0,18.1,96.8,No,Summer,3.24
+STU2276,18,Female,2,Humanities,With Family,Intermediate,23.6,5.9,0.7,40,3.7,Smartphone,No,2,4,7.0,3,4.0,6.0,31.5,84.3,No,Spring,3.63
+STU2277,19,Male,4,Social Sciences,Dormitory,Night Owl,1.1,7.0,0.5,57,3.3,Smartphone,No,0,0,8.0,7,5.758762886597938,5.176954732510288,20.1,83.7,Yes,Fall,2.78
+STU2280,20,Female,1,Health Sciences,With Family,Intermediate,0.2,5.2,1.3,22,5.2,Smartphone,No,2,0,6.0,4,4.0,5.0,6.9,67.3,Yes,Fall,2.59
+STU2283,24,Male,5,Business,Homestay,Intermediate,0.8,6.4,2.6,39,1.2,Smartphone,No,1,3,7.0,3,5.0,6.0,21.1,70.8,No,Spring,2.84
+STU2284,17,Male,2,Arts,Dormitory,Early Bird,22.4,8.0,-0.1,37,6.9,Laptop,No,0,0,9.0,6,8.0,3.0,17.3,91.7,No,Spring,3.29
+STU2286,27,Female,1,Business,Dormitory,Early Bird,22.2,9.2,1.6,29,6.6,Smartphone,Yes,1,0,10.0,7,8.0,4.0,19.8,90.6,No,Fall,2.88
+STU2288,19,Male,1,STEM,With Family,Intermediate,22.6,6.0,1.2,61,5.6,Laptop,Yes,0,2,7.0,0,8.0,7.0,12.2,68.7,No,Fall,2.52
+STU2289,20,Male,2,STEM,Dormitory,Early Bird,22.3,7.5,1.8,11,5.4,Laptop,No,1,1,8.0,5,8.0,2.0,21.8,78.6,No,Summer,2.85
+STU2290,23,Male,3,Arts,Off-campus Apartment,Early Bird,23.0,5.3,2.3,9,2.9,Smartphone,No,1,4,7.0,1,8.0,3.0,28.9,66.8,No,Fall,2.9
+STU2291,23,Male,1,STEM,Off-campus Apartment,Intermediate,0.4,8.8,1.4,46,7.2,Smartphone,No,4,1,10.0,5,4.0,5.0,21.7,85.6,No,Spring,3.11
+STU2292,19,Female,5,Business,Off-campus Apartment,Night Owl,1.6,5.3,2.0,53,6.1,Laptop,No,3,0,5.0,6,4.0,4.0,7.4,65.6,Yes,Spring,2.89
+STU2293,21,Female,1,Health Sciences,With Family,Early Bird,20.3,6.5,2.3,40,8.4,Smartphone,Yes,2,2,10.0,3,9.0,4.0,12.5,94.7,No,Spring,2.88
+STU2295,23,Male,1,Arts,Off-campus Apartment,Night Owl,2.0,6.4,0.8,28,5.3,Smartphone,No,2,1,7.0,7,5.0,6.0,13.0,91.5,No,Spring,2.84
+STU2299,19,Male,5,STEM,Off-campus Apartment,Early Bird,23.3,7.8,0.6,27,4.4,Smartphone,No,3,1,10.0,3,7.0,5.0,1.3,77.6,No,Spring,3.05
+STU2300,20,Male,3,Arts,Homestay,Intermediate,23.4,7.0,-0.2,29,7.6,Laptop,Yes,1,0,8.0,7,5.0,4.0,11.2,59.1,No,Spring,2.51
+STU2302,21,Male,5,STEM,Off-campus Apartment,Early Bird,21.3,9.2,0.5,26,7.2,Laptop,No,1,1,10.0,0,10.0,3.0,18.5,85.4,No,Spring,3.28
+STU2303,19,Female,5,STEM,With Family,Intermediate,1.1,7.4,1.9,0,4.3,Smartphone,Yes,1,0,10.0,2,8.0,5.0,19.4,95.3,No,Summer,2.67
+STU2308,21,Male,1,Law,With Family,Early Bird,23.3,8.4,0.4,33,8.1,Smartphone,No,2,1,9.0,6,5.0,4.0,11.2,100.0,No,Fall,2.82
+STU2310,21,Male,4,STEM,Off-campus Apartment,Night Owl,0.0,4.1,2.4,43,1.8,Smartphone,No,2,5,4.0,0,5.0,3.0,29.0,70.6,No,Fall,2.8
+STU2312,17,Non-binary,1,Law,Off-campus Apartment,Intermediate,0.2,5.8,2.4,20,4.3,Smartphone,No,4,0,8.0,1,5.0,6.0,25.8,62.5,No,Fall,2.833833671399594
+STU2316,22,Female,4,STEM,With Family,Intermediate,23.5,4.9,1.6,18,4.2,Laptop,No,3,3,4.0,1,8.0,5.0,14.1,49.8,No,Fall,2.04
+STU2317,19,Female,4,Business,Off-campus Apartment,Intermediate,23.6,7.4,1.5,51,5.6,Laptop,No,1,0,7.0,5,7.0,4.0,27.6,82.0,No,Spring,2.62
+STU2322,19,Female,4,Social Sciences,Off-campus Apartment,Night Owl,0.7,6.2,2.2,34,8.5,Smartphone,No,2,0,10.0,1,7.0,10.0,15.4,94.7,No,Spring,2.79
+STU2323,23,Female,3,Business,Off-campus Apartment,Early Bird,22.2,8.8,1.5,70,6.3,Smartphone,No,2,0,8.0,0,9.0,4.0,15.5,71.7,No,Fall,2.5
+STU2324,22,Female,4,Law,With Family,Night Owl,2.0,5.0,1.0,70,3.4,Smartphone,Yes,1,1,4.0,2,7.0,7.0,10.2,89.6,No,Fall,2.4
+STU2325,20,Non-binary,1,Health Sciences,Dormitory,Intermediate,0.2,8.5,1.9,48,6.8,Laptop,No,2,1,9.0,0,9.0,5.0,13.5,76.2,No,Fall,2.74
+STU2328,18,Male,5,Social Sciences,With Family,Night Owl,0.3,3.9,1.3,67,3.9,Laptop,No,0,4,5.0,7,4.0,6.0,23.2,55.5,No,Fall,2.72
+STU2329,21,Male,4,Humanities,Off-campus Apartment,Intermediate,23.9,5.5,2.2,20,8.5,Laptop,No,0,2,6.0,7,5.0,6.0,16.8,68.8,Yes,Fall,3.06
+STU2337,21,Male,5,STEM,Dormitory,Night Owl,2.6,7.5,1.9,240,7.6,Smartphone,No,1,0,10.0,1,6.0,6.0,11.0,88.7,No,Spring,3.17
+STU2339,19,Male,3,STEM,Dormitory,Early Bird,22.4,8.6,2.3,46,7.5,Smartphone,Yes,0,0,7.271255060728745,1,4.0,4.0,16.0,83.2,No,Fall,2.97
+STU2340,20,Female,1,STEM,With Family,Night Owl,1.4,6.1,0.8,46,5.8,Laptop,Yes,1,1,10.0,4,7.0,6.0,18.5,86.0,No,Spring,3.07
+STU2341,19,Male,1,Social Sciences,Off-campus Apartment,Night Owl,1.0,6.8,0.8,91,5.3,Laptop,No,1,0,6.0,3,4.0,4.0,21.2,96.8,No,Summer,3.18
+STU2352,24,Female,4,Business,With Family,Night Owl,1.1,3.7,2.8,74,5.6,Laptop,No,4,1,1.0,7,2.0,4.0,10.8,85.7,Yes,Spring,2.36
+STU2358,22,Female,3,STEM,Off-campus Apartment,Early Bird,22.5,6.4,3.1,9,5.6,Smartphone,No,2,1,5.0,6,4.0,1.0,19.2,94.0,Yes,Summer,2.59
+STU2359,22,Female,2,STEM,With Family,Intermediate,21.9,8.4,1.1,40,3.6,Smartphone,No,0,4,6.0,7,8.0,6.0,11.4,81.6,Yes,Fall,2.78
+STU2360,20,Female,5,Humanities,Off-campus Apartment,Intermediate,1.0,5.6,1.2,47,6.7,Smartphone,No,1,1,8.0,0,3.0,8.0,22.4,97.7,No,Fall,2.76
+STU2369,19,Male,3,STEM,Off-campus Apartment,Early Bird,21.1,6.9,1.5,29,8.5,Smartphone,Yes,2,3,8.0,0,8.0,5.0,17.5,76.2,No,Fall,2.66
+STU2370,20,Male,4,STEM,Homestay,Early Bird,22.6,6.6,1.5,31,4.3,Laptop,No,0,1,7.0,0,4.0,6.0,18.6,92.8,No,Spring,2.9
+STU2371,21,Male,1,Arts,Off-campus Apartment,Early Bird,21.4,7.7,0.3,12,5.0,Smartphone,No,3,1,10.0,2,9.0,6.0,12.7,100.0,No,Fall,3.12
+STU2372,21,Female,2,Social Sciences,Off-campus Apartment,Early Bird,22.7,6.7,1.8,17,3.3,Laptop,No,2,1,7.0,5,9.0,5.0,16.1,72.2,No,Fall,2.7
+STU2373,18,Female,4,Business,With Family,Early Bird,22.1,10.5,-1.0,14,2.3,Laptop,No,0,3,10.0,7,7.0,2.0,25.3,97.6,Yes,Fall,3.91
+STU2374,18,Male,5,Social Sciences,Off-campus Apartment,Night Owl,1.6,4.7,2.0,66,5.4,Smartphone,No,5,0,3.0,2,6.0,5.0,28.4,61.1,Yes,Spring,2.83
+STU2383,24,Female,1,STEM,Off-campus Apartment,Intermediate,1.5,7.5,0.0,42,6.4,Tablet,No,2,0,8.0,3,10.0,6.0,15.9,96.4,No,Spring,3.44
+STU2385,22,Female,5,Health Sciences,Off-campus Apartment,Early Bird,22.1,7.9,2.0,13,6.8,Laptop,Yes,0,0,8.0,7,7.0,6.0,25.3,77.7,No,Spring,2.77
+STU2386,20,Male,5,STEM,Dormitory,Night Owl,23.3,5.2,2.5,84,8.3,Laptop,No,0,0,4.0,7,5.0,10.0,14.0,87.3,No,Fall,2.49
+STU2388,23,Female,1,Business,Off-campus Apartment,Early Bird,22.5,6.1,1.2,56,5.0,Tablet,No,1,2,4.0,2,6.0,6.0,6.0,68.5,No,Fall,2.39
+STU2389,22,Prefer not to say,4,Law,With Family,Intermediate,0.3,7.9,0.9,0,7.6,Smartphone,No,1,0,7.0,2,6.0,6.0,23.2,98.2,No,Fall,3.07
+STU2392,20,Male,4,Law,With Family,Night Owl,2.1,5.0,1.6,54,3.1,Laptop,No,0,4,3.0,5,8.0,5.0,15.3,84.2,No,Fall,2.33
+STU2394,17,Prefer not to say,2,Business,Dormitory,Night Owl,0.7,5.3,0.5,68,4.9,Laptop,No,0,1,6.0,2,7.0,9.0,12.9,77.1,Yes,Fall,2.61
+STU2395,24,Male,3,Humanities,Off-campus Apartment,Early Bird,0.9,6.2,2.8,21,3.1,Laptop,No,0,2,9.0,3,5.0,8.0,8.8,82.0,No,Spring,3.3
+STU2396,18,Female,1,Business,With Family,Early Bird,22.7,6.1,1.4,30,6.6,Laptop,No,1,1,7.0,6,3.0,4.0,18.1,68.3,Yes,Fall,2.85
+STU2398,20,Male,3,STEM,Dormitory,Early Bird,21.7,6.3,0.7,37,5.8,Smartphone,No,0,4,8.0,1,5.0,8.0,13.7,87.8,No,Fall,2.85
+STU2400,20,Female,2,Business,With Family,Intermediate,21.9,6.0,2.0,47,7.1,Tablet,No,1,3,5.0,3,7.0,10.0,22.7,96.3,Yes,Fall,2.78
+STU2401,23,Male,5,STEM,Dormitory,Intermediate,23.7,7.9,0.4,38,3.3,Laptop,No,0,2,8.0,6,8.0,2.0,11.9,73.7,Yes,Spring,2.61
+STU2404,22,Male,3,STEM,Off-campus Apartment,Early Bird,23.2,8.8,1.3,39,5.6,Smartphone,No,0,0,8.0,4,7.0,4.0,10.9,86.7,No,Spring,3.2
+STU2407,22,Female,2,Business,Homestay,Night Owl,22.9,7.9,0.9,40,9.1,Laptop,No,2,1,9.0,3,7.0,5.0,13.9,61.2,No,Fall,3.39
+STU2408,18,Female,1,STEM,Off-campus Apartment,Early Bird,22.8,9.0,1.5,23,7.7,Smartphone,No,1,2,10.0,3,7.0,6.0,12.7,85.9,No,Spring,2.47
+STU2410,19,Female,4,Social Sciences,Off-campus Apartment,Intermediate,23.4,7.9,0.3,32,4.5,Laptop,No,1,1,10.0,0,8.0,6.0,16.2,90.8,No,Spring,3.01
+STU2412,21,Male,4,Business,Dormitory,Intermediate,1.1,6.4,1.4,24,7.3,Smartphone,No,2,1,7.0,5,7.0,5.0,16.1,62.0,No,Summer,3.15
+STU2413,20,Non-binary,3,STEM,With Family,Night Owl,23.5,3.4,1.9,46,5.4,Smartphone,No,5,5,3.0,0,2.0,5.0,17.0,71.8,No,Spring,2.31
+STU2416,22,Female,1,Business,With Family,Early Bird,22.0,6.8,0.6,14,4.6,Smartphone,No,5,0,9.0,4,7.0,5.0,11.7,86.5,No,Spring,2.67
+STU2417,20,Female,1,Social Sciences,Dormitory,Night Owl,1.8,4.9,2.4,81,11.4,Tablet,No,1,3,5.0,0,3.0,10.0,8.5,70.5,Yes,Spring,2.34
+STU2420,24,Female,4,STEM,Dormitory,Intermediate,23.5,6.4,1.8,26,3.1,Laptop,No,2,1,8.0,4,7.0,5.0,11.8,66.9,No,Spring,2.96
+STU2421,18,Male,2,Arts,Off-campus Apartment,Night Owl,0.6,6.7,1.0,7,5.1,Smartphone,Yes,2,0,7.0,5,8.0,6.0,7.6,73.8,No,Spring,2.61
+STU2422,22,Female,1,Business,Dormitory,Night Owl,0.3,5.2,0.4,59,7.0,Laptop,No,2,0,6.0,5,7.0,5.176954732510288,17.1,81.8,No,Fall,2.78
+STU2424,17,Male,1,Humanities,Dormitory,Early Bird,23.4,9.0,1.9,25,4.0,Smartphone,Yes,1,0,10.0,4,3.0,5.0,16.9,67.3,Yes,Fall,2.99
+STU2428,21,Male,3,Humanities,Dormitory,Intermediate,0.4,6.4,0.6,39,3.1,Laptop,No,0,2,8.0,6,7.0,7.0,28.7,72.8,No,Summer,2.81
+STU2429,21,Female,1,Social Sciences,Off-campus Apartment,Intermediate,0.7,7.5,1.8,44,7.2,Tablet,No,2,4,6.0,1,2.0,4.0,4.5,94.4,No,Spring,3.18
+STU2430,20,Male,4,Business,Dormitory,Early Bird,22.3,6.7,2.5,10,5.5,Smartphone,No,1,1,7.0,3,6.0,5.0,15.7,70.9,Yes,Summer,2.64
+STU2432,22,Male,5,STEM,Off-campus Apartment,Early Bird,21.9,6.9,0.1,8,6.1,Smartphone,No,2,1,8.0,6,7.0,3.0,22.4,81.4,Yes,Summer,3.1
+STU2433,21,Female,3,Social Sciences,Dormitory,Intermediate,0.4,4.7,0.9,29,5.3,Smartphone,Yes,3,3,8.0,0,4.0,3.0,15.6,69.8,No,Fall,2.54
+STU2434,19,Female,4,STEM,Dormitory,Intermediate,23.4,6.8,1.3,24,7.4,Smartphone,No,1,3,8.0,1,9.0,6.0,14.3,84.9,No,Fall,3.18
+STU2435,20,Male,3,Social Sciences,With Family,Night Owl,0.3,7.9,1.4,72,5.3,Smartphone,Yes,1,0,8.0,4,3.0,4.0,8.4,84.9,No,Fall,2.7
+STU2442,23,Female,1,Business,Dormitory,Early Bird,22.8,7.8,2.8,36,8.8,Smartphone,Yes,2,2,9.0,0,8.0,5.0,17.9,98.2,No,Fall,2.86
+STU2444,21,Male,5,STEM,Dormitory,Night Owl,23.9,5.7,1.4,27,3.9,Smartphone,No,5,3,6.0,4,2.0,5.0,14.3,88.5,Yes,Spring,2.41
+STU2449,20,Female,1,Social Sciences,Dormitory,Early Bird,23.2,8.5,0.4,14,5.3,Smartphone,Yes,2,1,10.0,2,5.0,6.0,9.7,83.1,Yes,Fall,3.11
+STU2450,17,Male,2,Health Sciences,With Family,Night Owl,1.1,4.6,3.1,28,19.5,Smartphone,No,5,0,3.0,5,3.0,7.0,17.7,76.8,Yes,Fall,2.25
+STU2453,18,Male,3,Humanities,With Family,Intermediate,0.9,6.4,1.0,0,7.2,Tablet,No,1,2,9.0,7,8.0,5.0,22.9,69.4,No,Spring,3.03
+STU2456,23,Female,4,Humanities,With Family,Night Owl,3.4,4.5,1.3,41,8.2,Laptop,Yes,0,0,7.0,2,7.0,7.0,10.4,58.8,No,Spring,2.16
+STU2457,18,Female,5,Business,With Family,Night Owl,1.0,5.4,1.7,69,6.9,Smartphone,No,3,5,5.0,1,5.0,5.0,22.8,79.1,No,Summer,2.98
+STU2459,22,Female,4,Social Sciences,Off-campus Apartment,Night Owl,1.4,6.1,2.9,46,7.0,Smartphone,No,3,5,7.0,2,7.0,8.0,21.2,68.0,Yes,Fall,2.78
+STU2460,21,Male,4,Business,Dormitory,Early Bird,22.1,8.9,0.6,32,3.4,Smartphone,No,3,3,8.0,2,8.0,2.0,17.6,88.2,No,Fall,3.05
+STU2462,17,Male,3,Humanities,Off-campus Apartment,Intermediate,1.5,5.7,1.9,46,8.0,Smartphone,No,0,2,7.0,4,8.0,8.0,14.7,61.7,Yes,Fall,2.44
+STU2465,19,Female,3,STEM,With Family,Early Bird,22.1,7.0,3.1,25,6.8,Smartphone,No,0,1,10.0,7,7.0,5.0,20.2,81.7,Yes,Fall,2.92
+STU2466,18,Female,3,Business,Dormitory,Early Bird,22.3,7.5,3.3,5,5.6,Laptop,No,1,1,7.0,1,5.0,3.0,9.7,77.8,No,Spring,2.77
+STU2470,20,Female,2,Social Sciences,With Family,Intermediate,22.0,7.5,3.5,38,5.0,Laptop,No,1,1,7.0,2,6.0,4.0,9.6,87.8,No,Fall,2.43
+STU2471,20,Female,4,STEM,Dormitory,Early Bird,20.6,8.3,0.7,21,5.4,Smartphone,Yes,1,0,9.0,4,9.0,6.0,24.4,75.3,Yes,Spring,3.03
+STU2472,17,Male,1,STEM,Dormitory,Intermediate,22.9,6.8,1.6,56,6.2,Laptop,No,2,1,8.0,4,6.0,5.0,21.2,76.3,No,Spring,3.09
+STU2474,23,Female,1,Arts,Off-campus Apartment,Intermediate,0.3,6.4,1.4,6,4.9,Smartphone,No,0,1,8.0,6,6.0,4.0,16.4,74.8,Yes,Fall,2.83
+STU2475,18,Female,3,Health Sciences,Off-campus Apartment,Night Owl,1.0,5.1,2.6,37,4.4,Smartphone,No,0,3,7.0,2,9.0,6.0,22.3,81.7,No,Fall,2.91
+STU2477,21,Female,1,Arts,With Family,Early Bird,23.3,5.8,2.6,1,8.4,Smartphone,No,0,1,8.0,0,5.0,4.0,6.7,74.2,No,Spring,2.84
+STU2479,18,Male,4,Business,Dormitory,Intermediate,23.3,9.9,0.1,16,7.4,Laptop,No,2,2,10.0,6,8.0,4.0,13.2,96.6,No,Fall,2.88
+STU2480,20,Female,2,Business,Dormitory,Night Owl,3.9,7.7,1.2,5,7.3,Smartphone,No,1,0,10.0,5,5.0,7.0,22.1,82.7,Yes,Spring,2.73
+STU2484,22,Female,1,Humanities,Dormitory,Intermediate,21.2,7.0,0.9,31,4.2,Laptop,No,2,1,7.0,2,6.0,3.0,21.0,64.8,No,Spring,2.76
+STU2485,19,Male,5,STEM,Off-campus Apartment,Intermediate,21.9,6.8,0.5,21,6.1,Smartphone,No,1,0,10.0,1,9.0,6.0,21.8,76.9,Yes,Spring,3.14
+STU2486,21,Male,2,Humanities,Off-campus Apartment,Early Bird,22.4,8.2,1.1,17,2.6,Laptop,Yes,0,0,10.0,3,6.0,3.0,16.6,100.0,No,Spring,2.95
+STU2491,23,Male,4,STEM,Dormitory,Intermediate,0.1,8.9,1.6,43,7.2,Smartphone,Yes,4,1,8.0,1,4.0,1.0,8.3,94.9,Yes,Spring,3.19
+STU2492,21,Male,4,Business,Off-campus Apartment,Night Owl,0.8,5.8,2.1,61,7.0,Smartphone,No,1,1,7.0,4,5.0,4.0,20.2,61.8,Yes,Fall,2.97
+STU2496,18,Male,4,Humanities,Dormitory,Intermediate,22.5,7.5,0.4,37,5.0,Smartphone,Yes,2,0,8.0,4,7.0,4.0,10.1,90.8,No,Fall,3.21
+STU2497,22,Male,2,Health Sciences,Dormitory,Night Owl,0.8,6.2,2.4,34,6.4,Smartphone,No,2,2,10.0,4,6.0,5.0,17.2,70.7,No,Spring,2.87
+STU2499,22,Male,3,STEM,Dormitory,Early Bird,23.6,9.0,2.3,26,5.8,Laptop,No,1,0,10.0,7,7.0,1.0,19.3,97.8,Yes,Spring,3.67
+STU2500,19,Female,4,STEM,Off-campus Apartment,Night Owl,3.3,6.7,1.2,83,6.4,Laptop,No,0,0,6.0,1,5.758762886597938,5.176954732510288,23.7,81.3,No,Fall,2.55

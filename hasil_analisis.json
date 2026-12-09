@@ -1,0 +1,1186 @@
+{
+  "audit": {
+    "rows_before": 500,
+    "cols_before": 25,
+    "exact_duplicates": 0,
+    "duplicate_student_id": 0,
+    "missing_before": {
+      "student_id": 0,
+      "age": 0,
+      "gender": 0,
+      "year_of_study": 0,
+      "major_category": 0,
+      "residence_type": 0,
+      "chronotype": 0,
+      "avg_bedtime_hour": 0,
+      "avg_sleep_hours_weekday": 0,
+      "weekend_sleep_delta_hours": 0,
+      "pre_sleep_screen_time_min": 0,
+      "daily_screen_time_hours": 0,
+      "primary_device": 0,
+      "device_free_before_bed": 9,
+      "caffeine_drinks_per_day": 0,
+      "naps_per_week": 0,
+      "sleep_quality_score": 6,
+      "exercise_days_per_week": 0,
+      "energy_level": 15,
+      "concentration_difficulty": 14,
+      "weekly_study_hours": 0,
+      "class_attendance_percent": 0,
+      "has_part_time_job": 0,
+      "semester_type": 0,
+      "cgpa": 7
+    },
+    "dtypes_before": {
+      "student_id": "object",
+      "age": "int64",
+      "gender": "object",
+      "year_of_study": "int64",
+      "major_category": "object",
+      "residence_type": "object",
+      "chronotype": "object",
+      "avg_bedtime_hour": "float64",
+      "avg_sleep_hours_weekday": "float64",
+      "weekend_sleep_delta_hours": "float64",
+      "pre_sleep_screen_time_min": "int64",
+      "daily_screen_time_hours": "float64",
+      "primary_device": "object",
+      "device_free_before_bed": "object",
+      "caffeine_drinks_per_day": "int64",
+      "naps_per_week": "int64",
+      "sleep_quality_score": "float64",
+      "exercise_days_per_week": "int64",
+      "energy_level": "float64",
+      "concentration_difficulty": "float64",
+      "weekly_study_hours": "float64",
+      "class_attendance_percent": "float64",
+      "has_part_time_job": "object",
+      "semester_type": "object",
+      "cgpa": "float64"
+    },
+    "all_null_columns": [],
+    "head5": [
+      {
+        "student_id": "STU2001",
+        "age": 21,
+        "gender": "Male",
+        "year_of_study": 3,
+        "major_category": "Humanities",
+        "residence_type": "With Family",
+        "chronotype": "Early Bird",
+        "avg_bedtime_hour": 22.3,
+        "avg_sleep_hours_weekday": 7.6,
+        "weekend_sleep_delta_hours": 2.0,
+        "pre_sleep_screen_time_min": 12,
+        "daily_screen_time_hours": 7.1,
+        "primary_device": "Tablet",
+        "device_free_before_bed": "No",
+        "caffeine_drinks_per_day": 2,
+        "naps_per_week": 0,
+        "sleep_quality_score": 10.0,
+        "exercise_days_per_week": 7,
+        "energy_level": 5.0,
+        "concentration_difficulty": 7.0,
+        "weekly_study_hours": 15.6,
+        "class_attendance_percent": 80.0,
+        "has_part_time_job": "No",
+        "semester_type": "Spring",
+        "cgpa": 2.99
+      },
+      {
+        "student_id": "STU2002",
+        "age": 20,
+        "gender": "Female",
+        "year_of_study": 2,
+        "major_category": "STEM",
+        "residence_type": "Dormitory",
+        "chronotype": "Intermediate",
+        "avg_bedtime_hour": 23.1,
+        "avg_sleep_hours_weekday": 5.9,
+        "weekend_sleep_delta_hours": 2.7,
+        "pre_sleep_screen_time_min": 49,
+        "daily_screen_time_hours": 5.7,
+        "primary_device": "Laptop",
+        "device_free_before_bed": "Yes",
+        "caffeine_drinks_per_day": 1,
+        "naps_per_week": 3,
+        "sleep_quality_score": 7.0,
+        "exercise_days_per_week": 3,
+        "energy_level": 6.0,
+        "concentration_difficulty": 7.0,
+        "weekly_study_hours": 17.5,
+        "class_attendance_percent": 78.9,
+        "has_part_time_job": "No",
+        "semester_type": "Summer",
+        "cgpa": 2.88
+      },
+      {
+        "student_id": "STU2003",
+        "age": 20,
+        "gender": "Male",
+        "year_of_study": 4,
+        "major_category": "Social Sciences",
+        "residence_type": "With Family",
+        "chronotype": "Intermediate",
+        "avg_bedtime_hour": 23.4,
+        "avg_sleep_hours_weekday": 8.4,
+        "weekend_sleep_delta_hours": 1.8,
+        "pre_sleep_screen_time_min": 22,
+        "daily_screen_time_hours": 2.3,
+        "primary_device": "Smartphone",
+        "device_free_before_bed": "No",
+        "caffeine_drinks_per_day": 2,
+        "naps_per_week": 1,
+        "sleep_quality_score": 9.0,
+        "exercise_days_per_week": 2,
+        "energy_level": 5.0,
+        "concentration_difficulty": 1.0,
+        "weekly_study_hours": 19.0,
+        "class_attendance_percent": 69.7,
+        "has_part_time_job": "Yes",
+        "semester_type": "Spring",
+        "cgpa": 3.15
+      },
+      {
+        "student_id": "STU2004",
+        "age": 22,
+        "gender": "F",
+        "year_of_study": 1,
+        "major_category": "Humanities",
+        "residence_type": "Off-campus Apartment",
+        "chronotype": "Night Owl",
+        "avg_bedtime_hour": 0.9,
+        "avg_sleep_hours_weekday": 5.1,
+        "weekend_sleep_delta_hours": 2.4,
+        "pre_sleep_screen_time_min": 32,
+        "daily_screen_time_hours": 4.8,
+        "primary_device": "Laptop",
+        "device_free_before_bed": "No",
+        "caffeine_drinks_per_day": 1,
+        "naps_per_week": 3,
+        "sleep_quality_score": 6.0,
+        "exercise_days_per_week": 4,
+        "energy_level": 3.0,
+        "concentration_difficulty": 7.0,
+        "weekly_study_hours": 7.3,
+        "class_attendance_percent": 59.1,
+        "has_part_time_job": "No",
+        "semester_type": "Fall",
+        "cgpa": 2.27
+      },
+      {
+        "student_id": "STU2005",
+        "age": 23,
+        "gender": "Female",
+        "year_of_study": 4,
+        "major_category": "Social Sciences",
+        "residence_type": "Off-campus Apartment",
+        "chronotype": "Early Bird",
+        "avg_bedtime_hour": 23.4,
+        "avg_sleep_hours_weekday": 5.9,
+        "weekend_sleep_delta_hours": 2.0,
+        "pre_sleep_screen_time_min": 27,
+        "daily_screen_time_hours": 4.5,
+        "primary_device": "Smartphone",
+        "device_free_before_bed": "No",
+        "caffeine_drinks_per_day": 4,
+        "naps_per_week": 2,
+        "sleep_quality_score": 7.0,
+        "exercise_days_per_week": 6,
+        "energy_level": 8.0,
+        "concentration_difficulty": 3.0,
+        "weekly_study_hours": 23.6,
+        "class_attendance_percent": 79.9,
+        "has_part_time_job": "No",
+        "semester_type": "Summer",
+        "cgpa": 2.74
+      }
+    ],
+    "gender_before": {
+      "Female": 190,
+      "Male": 180,
+      "male": 30,
+      "female": 28,
+      "F": 24,
+      "M": 23,
+      "Non-binary": 13,
+      "Prefer not to say": 12
+    },
+    "gender_after": {
+      "Female": 242,
+      "Male": 233,
+      "Non-binary": 13,
+      "Prefer not to say": 12
+    },
+    "imputation": {
+      "sleep_quality_score": {
+        "method": "mean",
+        "value": 7.271255060728745,
+        "count": 6
+      },
+      "energy_level": {
+        "method": "mean",
+        "value": 5.758762886597938,
+        "count": 15
+      },
+      "concentration_difficulty": {
+        "method": "mean",
+        "value": 5.176954732510288,
+        "count": 14
+      },
+      "cgpa": {
+        "method": "mean",
+        "value": 2.833833671399594,
+        "count": 7
+      },
+      "device_free_before_bed": {
+        "method": "modus",
+        "value": "No",
+        "count": 9
+      }
+    },
+    "rows_after": 500,
+    "cols_after": 25,
+    "missing_after": {
+      "student_id": 0,
+      "age": 0,
+      "gender": 0,
+      "year_of_study": 0,
+      "major_category": 0,
+      "residence_type": 0,
+      "chronotype": 0,
+      "avg_bedtime_hour": 0,
+      "avg_sleep_hours_weekday": 0,
+      "weekend_sleep_delta_hours": 0,
+      "pre_sleep_screen_time_min": 0,
+      "daily_screen_time_hours": 0,
+      "primary_device": 0,
+      "device_free_before_bed": 0,
+      "caffeine_drinks_per_day": 0,
+      "naps_per_week": 0,
+      "sleep_quality_score": 0,
+      "exercise_days_per_week": 0,
+      "energy_level": 0,
+      "concentration_difficulty": 0,
+      "weekly_study_hours": 0,
+      "class_attendance_percent": 0,
+      "has_part_time_job": 0,
+      "semester_type": 0,
+      "cgpa": 0
+    },
+    "zero_counts": {
+      "age": 0,
+      "year_of_study": 0,
+      "avg_bedtime_hour": 6,
+      "avg_sleep_hours_weekday": 0,
+      "weekend_sleep_delta_hours": 5,
+      "pre_sleep_screen_time_min": 14,
+      "daily_screen_time_hours": 0,
+      "caffeine_drinks_per_day": 120,
+      "naps_per_week": 128,
+      "sleep_quality_score": 0,
+      "exercise_days_per_week": 47,
+      "energy_level": 0,
+      "concentration_difficulty": 0,
+      "weekly_study_hours": 1,
+      "class_attendance_percent": 0,
+      "cgpa": 0
+    }
+  },
+  "N": 500,
+  "slovin_e": 0.05,
+  "n_exact": 222.22222222222223,
+  "n": 223,
+  "sampling": {
+    "population_counts": {
+      "Intermediate": 201,
+      "Early Bird": 152,
+      "Night Owl": 147
+    },
+    "exact_allocation": {
+      "Intermediate": 89.646,
+      "Early Bird": 67.792,
+      "Night Owl": 65.562
+    },
+    "allocation": {
+      "Intermediate": 90,
+      "Early Bird": 68,
+      "Night Owl": 65
+    },
+    "seed": 20261209
+  },
+  "normality_population": [
+    {
+      "variable": "age",
+      "label": "Usia",
+      "n": 500,
+      "mean": 20.26,
+      "sd": 1.994079413015144,
+      "skewness": 0.40994859900989833,
+      "kurtosis_excess": -0.028892158718657246,
+      "shapiro_w": 0.9602729678153992,
+      "p_value": 2.3012645955500233e-10,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "year_of_study",
+      "label": "Tahun studi",
+      "n": 500,
+      "mean": 2.954,
+      "sd": 1.4056442193324332,
+      "skewness": 0.01239452764319511,
+      "kurtosis_excess": -1.275773471862092,
+      "shapiro_w": 0.8894708752632141,
+      "p_value": 1.7834520654768465e-18,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "avg_bedtime_hour",
+      "label": "Jam tidur rata-rata",
+      "n": 500,
+      "mean": 12.7782,
+      "sd": 10.772656358114281,
+      "skewness": -0.15946591377193137,
+      "kurtosis_excess": -1.9607820889234908,
+      "shapiro_w": 0.6963807344436646,
+      "p_value": 4.9639574406523924e-29,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "avg_sleep_hours_weekday",
+      "label": "Durasi tidur weekday",
+      "n": 500,
+      "mean": 6.608199999999999,
+      "sd": 1.4357840058389164,
+      "skewness": -0.28417587671423494,
+      "kurtosis_excess": -0.08881772208593341,
+      "shapiro_w": 0.9912240505218506,
+      "p_value": 0.004630714189261198,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "weekend_sleep_delta_hours",
+      "label": "Selisih tidur akhir pekan",
+      "n": 500,
+      "mean": 1.5406,
+      "sd": 0.9654407240132179,
+      "skewness": -0.05380235967862823,
+      "kurtosis_excess": -0.1654645659096876,
+      "shapiro_w": 0.9958362579345703,
+      "p_value": 0.2089843899011612,
+      "normal_at_5pct": true
+    },
+    {
+      "variable": "pre_sleep_screen_time_min",
+      "label": "Screen time sebelum tidur",
+      "n": 500,
+      "mean": 38.388,
+      "sd": 23.57347818518716,
+      "skewness": 1.5586849896740096,
+      "kurtosis_excess": 9.95155374757378,
+      "shapiro_w": 0.9210295081138611,
+      "p_value": 1.5899910621585832e-15,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "daily_screen_time_hours",
+      "label": "Screen time harian",
+      "n": 500,
+      "mean": 5.827,
+      "sd": 2.046192759643929,
+      "skewness": 0.5006079849587814,
+      "kurtosis_excess": 3.4588790651552017,
+      "shapiro_w": 0.9733501672744751,
+      "p_value": 6.734033775046555e-08,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "caffeine_drinks_per_day",
+      "label": "Minuman berkafein per hari",
+      "n": 500,
+      "mean": 1.502,
+      "sd": 1.2732786328820207,
+      "skewness": 0.8961328054455034,
+      "kurtosis_excess": 0.8755943318694928,
+      "shapiro_w": 0.8857203722000122,
+      "p_value": 8.773542865831973e-19,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "naps_per_week",
+      "label": "Tidur siang per minggu",
+      "n": 500,
+      "mean": 1.458,
+      "sd": 1.331082100818066,
+      "skewness": 1.037589465728709,
+      "kurtosis_excess": 0.9142007901843305,
+      "shapiro_w": 0.8669417500495911,
+      "p_value": 3.188294646547193e-20,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "sleep_quality_score",
+      "label": "Skor kualitas tidur",
+      "n": 500,
+      "mean": 7.271255060728745,
+      "sd": 2.118556160249938,
+      "skewness": -0.5929961766149129,
+      "kurtosis_excess": -0.15413265933307718,
+      "shapiro_w": 0.9319362640380859,
+      "p_value": 2.6089270378933625e-14,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "exercise_days_per_week",
+      "label": "Hari olahraga per minggu",
+      "n": 500,
+      "mean": 3.666,
+      "sd": 2.27701858298401,
+      "skewness": -0.01806086328590658,
+      "kurtosis_excess": -1.226692387854561,
+      "shapiro_w": 0.9254884719848633,
+      "p_value": 4.8198893674530376e-15,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "energy_level",
+      "label": "Level energi",
+      "n": 500,
+      "mean": 5.758762886597939,
+      "sd": 1.9517092132718588,
+      "skewness": -0.10733070542723741,
+      "kurtosis_excess": -0.24296891881437244,
+      "shapiro_w": 0.9735848903656006,
+      "p_value": 7.559988546290697e-08,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "concentration_difficulty",
+      "label": "Kesulitan konsentrasi",
+      "n": 500,
+      "mean": 5.176954732510288,
+      "sd": 2.0043949171698134,
+      "skewness": 0.08321216760668146,
+      "kurtosis_excess": -0.2582887040440571,
+      "shapiro_w": 0.9724171161651611,
+      "p_value": 4.2758578899793065e-08,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "weekly_study_hours",
+      "label": "Jam belajar mingguan",
+      "n": 500,
+      "mean": 16.5714,
+      "sd": 6.927899654819959,
+      "skewness": 2.3331656849051883,
+      "kurtosis_excess": 22.356549585543437,
+      "shapiro_w": 0.8853905200958252,
+      "p_value": 8.249712648356868e-19,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "class_attendance_percent",
+      "label": "Persentase kehadiran kelas",
+      "n": 500,
+      "mean": 79.24719999999998,
+      "sd": 11.983512895751616,
+      "skewness": -0.27968537050918424,
+      "kurtosis_excess": -0.09360476462558642,
+      "shapiro_w": 0.9835318922996521,
+      "p_value": 1.9337750927661546e-05,
+      "normal_at_5pct": false
+    },
+    {
+      "variable": "cgpa",
+      "label": "CGPA",
+      "n": 500,
+      "mean": 2.8338336713995944,
+      "sd": 0.33241466233844846,
+      "skewness": 0.08816516493373434,
+      "kurtosis_excess": 0.4049221944086172,
+      "shapiro_w": 0.9940958023071289,
+      "p_value": 0.049523692578077316,
+      "normal_at_5pct": false
+    }
+  ],
+  "eda_population_chronotype": [
+    {
+      "chronotype": "Early Bird",
+      "n": 152,
+      "sleep": 7.565131578947369,
+      "quality": 8.507138291071808,
+      "cgpa": 2.9604704014092023,
+      "screen": 5.709868421052631
+    },
+    {
+      "chronotype": "Intermediate",
+      "n": 201,
+      "sleep": 6.723383084577115,
+      "quality": 7.478961467963824,
+      "cgpa": 2.833819240511439,
+      "screen": 5.8
+    },
+    {
+      "chronotype": "Night Owl",
+      "n": 147,
+      "sleep": 5.461224489795918,
+      "quality": 5.709328265719243,
+      "cgpa": 2.702909301651695,
+      "screen": 5.985034013605442
+    }
+  ],
+  "descriptive_numeric_sample": [
+    {
+      "variable": "age",
+      "label": "Usia",
+      "mean": 20.358744394618835,
+      "median": 20.0,
+      "mode": 20.0,
+      "mode_count": 46,
+      "sd": 1.976552244873364,
+      "variance": 3.906758776713934,
+      "min": 17.0,
+      "q1": 19.0,
+      "q3": 22.0,
+      "max": 27.0,
+      "skewness": 0.40984798428006036,
+      "kurtosis_excess": 0.158390223586645
+    },
+    {
+      "variable": "year_of_study",
+      "label": "Tahun studi",
+      "mean": 2.9461883408071747,
+      "median": 3.0,
+      "mode": 4.0,
+      "mode_count": 55,
+      "sd": 1.4163686916457388,
+      "variance": 2.0061002706742617,
+      "min": 1.0,
+      "q1": 2.0,
+      "q3": 4.0,
+      "max": 5.0,
+      "skewness": -0.03850327478820037,
+      "kurtosis_excess": -1.3286008708354102
+    },
+    {
+      "variable": "avg_bedtime_hour",
+      "label": "Jam tidur rata-rata",
+      "mean": 12.81659192825112,
+      "median": 21.5,
+      "mode": 23.5,
+      "mode_count": 10,
+      "sd": 10.757471447153879,
+      "variance": 115.72319193633096,
+      "min": 0.0,
+      "q1": 1.2000000000000002,
+      "q3": 22.8,
+      "max": 24.0,
+      "skewness": -0.1713953983966629,
+      "kurtosis_excess": -1.9670180172068619
+    },
+    {
+      "variable": "avg_sleep_hours_weekday",
+      "label": "Durasi tidur weekday",
+      "mean": 6.654708520179372,
+      "median": 6.6,
+      "mode": 6.4,
+      "mode_count": 12,
+      "sd": 1.3954116510614603,
+      "variance": 1.9471736759180704,
+      "min": 3.2,
+      "q1": 5.7,
+      "q3": 7.8,
+      "max": 10.5,
+      "skewness": -0.03791223410809718,
+      "kurtosis_excess": -0.4266122969013546
+    },
+    {
+      "variable": "weekend_sleep_delta_hours",
+      "label": "Selisih tidur akhir pekan",
+      "mean": 1.4874439461883409,
+      "median": 1.4,
+      "mode": 0.4,
+      "mode_count": 11,
+      "sd": 0.962506213971581,
+      "variance": 0.9264182119339068,
+      "min": -1.0,
+      "q1": 0.8,
+      "q3": 2.2,
+      "max": 3.8,
+      "skewness": 0.06311328357219106,
+      "kurtosis_excess": -0.41354328455408984
+    },
+    {
+      "variable": "pre_sleep_screen_time_min",
+      "label": "Screen time sebelum tidur",
+      "mean": 38.026905829596416,
+      "median": 34.0,
+      "mode": 20.0,
+      "mode_count": 7,
+      "sd": 24.15600932126269,
+      "variance": 583.51278632893,
+      "min": 0.0,
+      "q1": 22.0,
+      "q3": 51.5,
+      "max": 240.0,
+      "skewness": 2.8295128294325687,
+      "kurtosis_excess": 20.86761747822304
+    },
+    {
+      "variable": "daily_screen_time_hours",
+      "label": "Screen time harian",
+      "mean": 5.795067264573992,
+      "median": 5.6,
+      "mode": 5.6,
+      "mode_count": 8,
+      "sd": 2.2584222488307306,
+      "variance": 5.100471054013655,
+      "min": 0.5,
+      "q1": 4.2,
+      "q3": 7.2,
+      "max": 19.5,
+      "skewness": 1.0006431734189836,
+      "kurtosis_excess": 5.270600947736204
+    },
+    {
+      "variable": "caffeine_drinks_per_day",
+      "label": "Minuman berkafein per hari",
+      "mean": 1.4753363228699552,
+      "median": 1.0,
+      "mode": 1.0,
+      "mode_count": 66,
+      "sd": 1.2938077571662396,
+      "variance": 1.6739385125035353,
+      "min": 0.0,
+      "q1": 0.0,
+      "q3": 2.0,
+      "max": 5.0,
+      "skewness": 0.873320435708826,
+      "kurtosis_excess": 0.45321855259716104
+    },
+    {
+      "variable": "naps_per_week",
+      "label": "Tidur siang per minggu",
+      "mean": 1.4260089686098654,
+      "median": 1.0,
+      "mode": 1.0,
+      "mode_count": 82,
+      "sd": 1.3498901323028372,
+      "variance": 1.822203369288571,
+      "min": 0.0,
+      "q1": 0.0,
+      "q3": 2.0,
+      "max": 6.0,
+      "skewness": 1.0731513660954666,
+      "kurtosis_excess": 0.7940262140560272
+    },
+    {
+      "variable": "sleep_quality_score",
+      "label": "Skor kualitas tidur",
+      "mean": 7.41498883462537,
+      "median": 7.0,
+      "mode": 7.0,
+      "mode_count": 48,
+      "sd": 1.9838799120280293,
+      "variance": 3.935779505348341,
+      "min": 1.0,
+      "q1": 6.0,
+      "q3": 9.0,
+      "max": 10.0,
+      "skewness": -0.6028903123431328,
+      "kurtosis_excess": 0.16226431988449574
+    },
+    {
+      "variable": "exercise_days_per_week",
+      "label": "Hari olahraga per minggu",
+      "mean": 3.4708520179372195,
+      "median": 3.0,
+      "mode": 4.0,
+      "mode_count": 35,
+      "sd": 2.328399421360101,
+      "variance": 5.421443865390054,
+      "min": 0.0,
+      "q1": 1.5,
+      "q3": 6.0,
+      "max": 7.0,
+      "skewness": 0.11724771324693305,
+      "kurtosis_excess": -1.2290212893097
+    },
+    {
+      "variable": "energy_level",
+      "label": "Level energi",
+      "mean": 5.814137118025057,
+      "median": 6.0,
+      "mode": 5.0,
+      "mode_count": 46,
+      "sd": 2.020888256490913,
+      "variance": 4.083989345222883,
+      "min": 1.0,
+      "q1": 5.0,
+      "q3": 7.0,
+      "max": 10.0,
+      "skewness": -0.15922326424870667,
+      "kurtosis_excess": -0.3287340693405696
+    },
+    {
+      "variable": "concentration_difficulty",
+      "label": "Kesulitan konsentrasi",
+      "mean": 5.308900330325343,
+      "median": 5.0,
+      "mode": 5.0,
+      "mode_count": 50,
+      "sd": 1.925268245669669,
+      "variance": 3.706657817783965,
+      "min": 1.0,
+      "q1": 4.0,
+      "q3": 6.0,
+      "max": 10.0,
+      "skewness": 0.2069312354943435,
+      "kurtosis_excess": 0.14598854193525224
+    },
+    {
+      "variable": "weekly_study_hours",
+      "label": "Jam belajar mingguan",
+      "mean": 16.42556053811659,
+      "median": 16.5,
+      "mode": 21.2,
+      "mode_count": 5,
+      "sd": 6.179012831494128,
+      "variance": 38.18019957176908,
+      "min": 0.0,
+      "q1": 11.850000000000001,
+      "q3": 20.299999999999997,
+      "max": 39.1,
+      "skewness": 0.23954400077047328,
+      "kurtosis_excess": 0.34320584021003686
+    },
+    {
+      "variable": "class_attendance_percent",
+      "label": "Persentase kehadiran kelas",
+      "mean": 80.14843049327354,
+      "median": 81.2,
+      "mode": 100.0,
+      "mode_count": 12,
+      "sd": 11.629935153288544,
+      "variance": 135.25539166969662,
+      "min": 36.9,
+      "q1": 71.30000000000001,
+      "q3": 87.85,
+      "max": 100.0,
+      "skewness": -0.2570922119131099,
+      "kurtosis_excess": -0.06491358095297572
+    },
+    {
+      "variable": "cgpa",
+      "label": "CGPA",
+      "mean": 2.839020183920174,
+      "median": 2.85,
+      "mode": 2.88,
+      "mode_count": 8,
+      "sd": 0.306986955602245,
+      "variance": 0.09424099090993474,
+      "min": 1.9,
+      "q1": 2.615,
+      "q3": 3.05,
+      "max": 3.91,
+      "skewness": 0.1092949537661775,
+      "kurtosis_excess": 0.6249810375329976
+    }
+  ],
+  "descriptive_categorical_sample": {
+    "gender": [
+      {
+        "category": "Female",
+        "frequency": 111,
+        "percent": 49.775784753363226
+      },
+      {
+        "category": "Male",
+        "frequency": 103,
+        "percent": 46.18834080717489
+      },
+      {
+        "category": "Prefer not to say",
+        "frequency": 5,
+        "percent": 2.242152466367713
+      },
+      {
+        "category": "Non-binary",
+        "frequency": 4,
+        "percent": 1.7937219730941705
+      }
+    ],
+    "major_category": [
+      {
+        "category": "STEM",
+        "frequency": 80,
+        "percent": 35.874439461883405
+      },
+      {
+        "category": "Business",
+        "frequency": 47,
+        "percent": 21.076233183856502
+      },
+      {
+        "category": "Social Sciences",
+        "frequency": 33,
+        "percent": 14.798206278026907
+      },
+      {
+        "category": "Humanities",
+        "frequency": 20,
+        "percent": 8.968609865470851
+      },
+      {
+        "category": "Health Sciences",
+        "frequency": 20,
+        "percent": 8.968609865470851
+      },
+      {
+        "category": "Arts",
+        "frequency": 15,
+        "percent": 6.726457399103139
+      },
+      {
+        "category": "Law",
+        "frequency": 8,
+        "percent": 3.587443946188341
+      }
+    ],
+    "residence_type": [
+      {
+        "category": "Dormitory",
+        "frequency": 81,
+        "percent": 36.32286995515695
+      },
+      {
+        "category": "Off-campus Apartment",
+        "frequency": 72,
+        "percent": 32.28699551569507
+      },
+      {
+        "category": "With Family",
+        "frequency": 61,
+        "percent": 27.3542600896861
+      },
+      {
+        "category": "Homestay",
+        "frequency": 9,
+        "percent": 4.0358744394618835
+      }
+    ],
+    "chronotype": [
+      {
+        "category": "Intermediate",
+        "frequency": 90,
+        "percent": 40.35874439461883
+      },
+      {
+        "category": "Early Bird",
+        "frequency": 68,
+        "percent": 30.493273542600896
+      },
+      {
+        "category": "Night Owl",
+        "frequency": 65,
+        "percent": 29.14798206278027
+      }
+    ],
+    "primary_device": [
+      {
+        "category": "Smartphone",
+        "frequency": 126,
+        "percent": 56.502242152466366
+      },
+      {
+        "category": "Laptop",
+        "frequency": 83,
+        "percent": 37.219730941704036
+      },
+      {
+        "category": "Tablet",
+        "frequency": 14,
+        "percent": 6.278026905829597
+      }
+    ],
+    "device_free_before_bed": [
+      {
+        "category": "No",
+        "frequency": 174,
+        "percent": 78.02690582959642
+      },
+      {
+        "category": "Yes",
+        "frequency": 49,
+        "percent": 21.973094170403588
+      }
+    ],
+    "has_part_time_job": [
+      {
+        "category": "No",
+        "frequency": 149,
+        "percent": 66.81614349775785
+      },
+      {
+        "category": "Yes",
+        "frequency": 74,
+        "percent": 33.18385650224215
+      }
+    ],
+    "semester_type": [
+      {
+        "category": "Fall",
+        "frequency": 103,
+        "percent": 46.18834080717489
+      },
+      {
+        "category": "Spring",
+        "frequency": 93,
+        "percent": 41.70403587443946
+      },
+      {
+        "category": "Summer",
+        "frequency": 27,
+        "percent": 12.10762331838565
+      }
+    ]
+  },
+  "results": {
+    "rq1_mean": {
+      "n": 223,
+      "mean": 6.654708520179372,
+      "sd": 1.3954116510614603,
+      "se": 0.0934436756544389,
+      "mu0": 7.0,
+      "t": -3.6951829795045694,
+      "df": 222,
+      "p_value": 0.00013839562008030636,
+      "critical": -1.651746358679465,
+      "ci95": [
+        6.470558377521376,
+        6.838858662837367
+      ],
+      "upper_bound_95": 6.809053771183216,
+      "shapiro_w": 0.9912309646606445,
+      "shapiro_p": 0.20007012784481049,
+      "cohen_d": -0.24744775461633287
+    },
+    "rq2_proportion": {
+      "n": 223,
+      "success": 134,
+      "phat": 0.600896860986547,
+      "p0": 0.5,
+      "z": 3.013422885820912,
+      "p_value": 0.001291593407761661,
+      "critical": 1.6448536269514722,
+      "ci95_wilson": [
+        0.5354374444251151,
+        0.6629389909670151
+      ],
+      "binomial_exact_p": 0.0015631705865803511
+    },
+    "rq3_anova": {
+      "groups": {
+        "Early Bird": {
+          "n": 68,
+          "mean": 2.946176470588235,
+          "sd": 0.2927687152551199,
+          "median": 2.91,
+          "min": 2.26,
+          "max": 3.91,
+          "shapiro_p": 0.05283382534980774
+        },
+        "Intermediate": {
+          "n": 90,
+          "mean": 2.8351963038088797,
+          "sd": 0.2857475756574957,
+          "median": 2.81,
+          "min": 2.04,
+          "max": 3.63,
+          "shapiro_p": 0.25256842374801636
+        },
+        "Night Owl": {
+          "n": 65,
+          "mean": 2.73221282571384,
+          "sd": 0.3159327250497161,
+          "median": 2.78,
+          "min": 1.9,
+          "max": 3.48,
+          "shapiro_p": 0.7992553114891052
+        }
+      },
+      "f": 8.640098176521859,
+      "p_value": 0.00024419156192340407,
+      "df_between": 2,
+      "df_within": 220,
+      "ss_between": 1.5236316947047088,
+      "ss_within": 19.397868287300803,
+      "ss_total": 20.92149998200551,
+      "ms_between": 0.7618158473523544,
+      "ms_within": 0.08817212857864001,
+      "eta_squared": 0.07282612126354122,
+      "levene_stat": 0.6195849702500167,
+      "levene_p": 0.5391041164476749,
+      "tukey": [
+        {
+          "group1": "Early Bird",
+          "group2": "Intermediate",
+          "mean_diff": -0.111,
+          "p_adj": 0.0543,
+          "lower": -0.2236,
+          "upper": 0.0016,
+          "reject": false
+        },
+        {
+          "group1": "Early Bird",
+          "group2": "Night Owl",
+          "mean_diff": -0.214,
+          "p_adj": 0.0001,
+          "lower": -0.3355,
+          "upper": -0.0924,
+          "reject": true
+        },
+        {
+          "group1": "Intermediate",
+          "group2": "Night Owl",
+          "mean_diff": -0.103,
+          "p_adj": 0.086,
+          "lower": -0.217,
+          "upper": 0.0111,
+          "reject": false
+        }
+      ]
+    },
+    "rq4_chi_square": {
+      "contingency": {
+        "Early Bird": {
+          "Rendah (<=5)": 2,
+          "Sedang (6-7)": 14,
+          "Tinggi (>=8)": 52
+        },
+        "Intermediate": {
+          "Rendah (<=5)": 8,
+          "Sedang (6-7)": 38,
+          "Tinggi (>=8)": 44
+        },
+        "Night Owl": {
+          "Rendah (<=5)": 25,
+          "Sedang (6-7)": 25,
+          "Tinggi (>=8)": 15
+        }
+      },
+      "expected": {
+        "Early Bird": {
+          "Rendah (<=5)": 10.672645739910314,
+          "Sedang (6-7)": 23.47982062780269,
+          "Tinggi (>=8)": 33.847533632286996
+        },
+        "Intermediate": {
+          "Rendah (<=5)": 14.125560538116591,
+          "Sedang (6-7)": 31.076233183856502,
+          "Tinggi (>=8)": 44.7982062780269
+        },
+        "Night Owl": {
+          "Rendah (<=5)": 10.201793721973095,
+          "Sedang (6-7)": 22.443946188340806,
+          "Tinggi (>=8)": 32.3542600896861
+        }
+      },
+      "chi2": 55.88837465543348,
+      "df": 4,
+      "p_value": 2.1161916800407696e-11,
+      "critical": 9.487729036781154,
+      "cramers_v": 0.3539918884310246,
+      "min_expected": 10.201793721973095,
+      "cells_expected_below_5": 0
+    },
+    "rq5_regression": {
+      "correlations": {
+        "avg_sleep_hours_weekday": {
+          "pearson_r": 0.4740771261536175,
+          "pearson_p": 6.765439268650224e-14,
+          "spearman_rho": 0.4384509787230062,
+          "spearman_p": 6.827187425924859e-12
+        },
+        "daily_screen_time_hours": {
+          "pearson_r": -0.13747720231382587,
+          "pearson_p": 0.04024899081534858,
+          "spearman_rho": -0.06390498394396632,
+          "spearman_p": 0.3421563759074746
+        },
+        "weekly_study_hours": {
+          "pearson_r": 0.3371016714673615,
+          "pearson_p": 2.5031658600056956e-07,
+          "spearman_rho": 0.3182540374417383,
+          "spearman_p": 1.2185281810336885e-06
+        }
+      },
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 1.868348083587855,
+          "se": 0.11025636786294404,
+          "t": 16.94548913410911,
+          "p_value": 1.0301784796770299e-41,
+          "ci_lower": 1.6510487292218237,
+          "ci_upper": 2.0856474379538863
+        },
+        {
+          "term": "avg_sleep_hours_weekday",
+          "coef": 0.10831646601851909,
+          "se": 0.011927602181440596,
+          "t": 9.081160183818003,
+          "p_value": 6.448071694156593e-17,
+          "ci_lower": 0.08480888724190129,
+          "ci_upper": 0.13182404479513687
+        },
+        {
+          "term": "daily_screen_time_hours",
+          "coef": -0.006357973727004277,
+          "se": 0.007602489562471764,
+          "t": -0.8363015397468218,
+          "p_value": 0.4038968536313031,
+          "ci_lower": -0.02134138108496451,
+          "ci_upper": 0.008625433630955956
+        },
+        {
+          "term": "weekly_study_hours",
+          "coef": 0.017454654030968013,
+          "se": 0.002782532603471998,
+          "t": 6.27293782979879,
+          "p_value": 1.8680060230577915e-09,
+          "ci_lower": 0.011970684715123074,
+          "ci_upper": 0.02293862334681295
+        }
+      ],
+      "r_squared": 0.3582764327663758,
+      "adj_r_squared": 0.3494856989686549,
+      "f": 40.75614630251503,
+      "f_p_value": 5.7390112619513095e-21,
+      "df_model": 3,
+      "df_resid": 219,
+      "residual_se": 0.24759869210130642,
+      "aic": 14.218351383972447,
+      "bic": 27.847038469812922,
+      "vif": {
+        "avg_sleep_hours_weekday": 1.0031532005182318,
+        "daily_screen_time_hours": 1.067525442124332,
+        "weekly_study_hours": 1.070471229749328
+      },
+      "residual_shapiro_w": 0.993065595626831,
+      "residual_shapiro_p": 0.3827270269393921,
+      "breusch_pagan_lm": 0.3100358944164493,
+      "breusch_pagan_p": 0.9581300808067976
+    }
+  },
+  "population_key_means": {
+    "avg_sleep_hours_weekday": 6.608199999999999,
+    "daily_screen_time_hours": 5.827,
+    "sleep_quality_score": 7.271255060728745,
+    "cgpa": 2.8338336713995944
+  },
+  "population_sleep_below_7": {
+    "count": 298,
+    "percent": 59.599999999999994
+  }
+}
