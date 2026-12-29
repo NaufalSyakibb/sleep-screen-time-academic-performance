@@ -74,6 +74,12 @@ Distribusi sampel terlihat mirip dengan data hasil cleansing, sehingga sampel cu
 
 ![Heatmap korelasi](grafik/06_heatmap_korelasi.png)
 
+### Uji Rata-Rata dan Proporsi Tidur
+
+![Uji rata-rata dan proporsi tidur](grafik/08_uji_rata_rata_proporsi.png)
+
+Interval kepercayaan 95% rata-rata tidur sampel (6,47–6,84 jam) seluruhnya berada di bawah batas 7 jam, dan 60,1% sampel tidur kurang dari 7 jam.
+
 ## Hasil Pengujian
 
 | Rumusan masalah | Metode | Hasil | Kesimpulan |
@@ -157,7 +163,8 @@ python buat_makalah.py
 │   ├── 04_line_graph_tahun_studi.png
 │   ├── 05_scatter_cgpa.png
 │   ├── 06_heatmap_korelasi.png
-│   └── 07_eda_populasi_chronotype.png
+│   ├── 07_eda_populasi_chronotype.png
+│   └── 08_uji_rata_rata_proporsi.png
 └── docs/
     ├── makalah-eda-tidur-screen-time-cgpa.pdf
     └── makalah-eda-tidur-screen-time-cgpa.docx
@@ -165,6 +172,11 @@ python buat_makalah.py
 
 ## Catatan Data
 
-Sumber asal, lisensi, dan periode dataset belum tercantum pada berkas yang diterima. Informasi tersebut perlu dilengkapi sebelum repository atau makalah dipublikasikan.
+Dataset berasal dari Kaggle, [Student Sleep, Screen Time & Academic Performance](https://www.kaggle.com/datasets/aamir28/student-sleep-screen-time-and-academic-performance) oleh Muhammad Aamir, berlisensi CC0 Public Domain. Data bersifat sintetis dan dibangkitkan secara programatis, bukan data mahasiswa nyata, sehingga tidak ada periode pengumpulan lapangan dan hasil analisis tidak untuk digeneralisasikan ke populasi mahasiswa sebenarnya.
 
 Hasil korelasi dan regresi menunjukkan hubungan statistik, bukan bukti sebab-akibat.
+
+## Kontributor
+
+- [NaufalSyakibb](https://github.com/NaufalSyakibb) — analisis utama, notebook, dan makalah
+- [fathirsabili-svg](https://github.com/fathirsabili-svg) — EDA deskriptif, uji rata-rata dan proporsi tidur, grafik uji
